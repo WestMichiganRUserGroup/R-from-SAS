@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_iris_diag_sgplot",
+  "source_file": "R_IML.sas",
+  "source_blob_sha": "850445d0d904f6f1c4b10100ca865c8724bae1ba",
+  "source_commit": "ba5317947c3e77a22d20aac818953f19b6bef602",
+  "notes": "Kept the closing PROC SGPLOT step from R_IML.sas verbatim (data=Work.SASIrisDiag, description=, scatter x=SepalWidth y=_resid). Substituted a 10-row inline DATALINES block shaped like the diagnostics table (SepalWidth, _resid) in place of the ExportDataSetToR/SUBMIT-R/ImportDataSetFromR round trip, which requires an R installation Jenner does not run."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ods_r_image",
+  "source_file": "odsimage.sas",
+  "source_blob_sha": "489cc842f5c5e79f471d30c0ca8c1b144f6cc09c",
+  "source_commit": "ba5317947c3e77a22d20aac818953f19b6bef602",
+  "notes": "Kept the ODS RTF and ODS PDF destinations, escapechar, and preimage TEXT= markup from odsimage.sas verbatim. Dropped the leading x \"myR\"; shell-out (launches an R batch job Jenner has no R install to run) and swapped the hardcoded w:\\iris.png path for a relative ./iris.png; Jenner does not need the referenced image to exist to emit the report."
+}
