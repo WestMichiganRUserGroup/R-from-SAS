@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_iml_matrix",
+  "source_file": "SASR.sas",
+  "source_blob_sha": "bac59df406c3b008b26535feea554d91ef5bfd50",
+  "source_commit": "ba5317947c3e77a22d20aac818953f19b6bef602",
+  "notes": "Kept the PROC IML matrix-multiplication half of SASR.sas verbatim (vector x, 3x3 matrix m, q = m*t(x), print q); dropped the paired SUBMIT / R block since it hands the same computation to an R session Jenner does not run."
+}

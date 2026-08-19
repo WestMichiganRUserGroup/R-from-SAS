@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-19T05:10:15Z",
+  "_captured_run_id": "r_fe4ad05843dc4b3188b39aeda18d3186",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: ODS RTF: wrote report to",
+    "NOTE: ODS PDF: wrote report to"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
